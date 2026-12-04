@@ -1,0 +1,51 @@
+<!DOCTYPE html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><title>Estación 11 Dance Academy — Demo</title>
+<style>
+:root{--bg:#141417;--bg2:#1f1f24;--tx:#faf6ea;--mu:#b9b5a8;--ac:#ffd62e;--ink:#141417;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--tx);font-family:system-ui,-apple-system,'Segoe UI',sans-serif;line-height:1.5}
+nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--bg);display:flex;gap:18px;align-items:center;padding:14px 5vw;border-bottom:1px solid #333;overflow-x:auto;white-space:nowrap}
+nav b{color:var(--ac);font-size:20px;margin-right:auto}nav a{color:var(--tx);text-decoration:none;font-size:15px}
+section{padding:64px 5vw;max-width:1100px;margin:auto}
+h1{font-size:clamp(40px,8vw,84px);line-height:1;margin:0 0 16px;text-transform:uppercase}h2{font-size:clamp(28px,5vw,44px);margin:0 0 24px;text-transform:uppercase;color:var(--ac)}
+.btn{display:inline-block;background:var(--ac);color:var(--ink);font-weight:700;padding:14px 26px;border-radius:999px;text-decoration:none;border:0;font-size:16px;cursor:pointer}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:18px}
+.card{background:var(--bg2);border-radius:18px;padding:22px;border:1px solid #333}.card h3{margin:0 0 6px;color:var(--ac)}.card p{margin:4px 0;color:var(--mu);font-size:15px}
+.tag{display:inline-block;background:#333;border-radius:99px;padding:2px 10px;font-size:13px;color:var(--tx)}
+form{display:grid;gap:12px;max-width:560px}input,select,textarea{width:100%;padding:12px;border-radius:10px;border:1px solid #444;background:var(--bg2);color:var(--tx);font:inherit}
+#ok{display:none;background:var(--bg2);border:1px solid var(--ac);border-radius:14px;padding:18px}
+.fab{position:fixed;right:18px;bottom:calc(18px + env(safe-area-inset-bottom,0px));background:#25d366;color:#fff;border-radius:999px;padding:14px 20px;font-weight:700;text-decoration:none;z-index:9}
+footer{text-align:center;color:var(--mu);padding:40px 5vw 90px;border-top:1px solid #333;font-size:14px}
+.hero{min-height:82vh;display:flex;align-items:center;padding:60px 5vw;background:radial-gradient(circle at 80% 20%,#ffd62e55,transparent 45%),radial-gradient(circle at 10% 90%,#ff4d8d44,transparent 45%),var(--bg);overflow:hidden}.hero .in{max-width:1100px;margin:auto;width:100%}
+.hero h1{font-size:clamp(48px,11vw,150px);line-height:.92;letter-spacing:-2px;margin:18px 0}
+.kt span{display:inline-block;opacity:0;transform:translateY(70px) skewY(9deg);animation:up .8s cubic-bezier(.2,.9,.3,1.25) forwards;animation-delay:calc(var(--i)*.14s)}
+.kt .hl{color:var(--ink);background:var(--ac);padding:0 .15em;border-radius:.12em;transform-origin:left;animation-name:up,pulse;animation-duration:.8s,2.4s;animation-delay:calc(var(--i)*.14s),1.4s;animation-iteration-count:1,infinite}
+@keyframes up{to{opacity:1;transform:none}}@keyframes pulse{50%{transform:rotate(-2deg) scale(1.05)}}
+.rot{font-size:clamp(22px,4vw,40px);margin:0 0 28px;font-weight:700}.rot b{color:var(--ac);display:inline-block;min-width:6ch;animation:fade .5s}@keyframes fade{from{opacity:0;transform:translateY(10px)}}
+.marq{background:var(--ac);color:var(--ink);overflow:hidden;white-space:nowrap;padding:14px 0;font-weight:800;text-transform:uppercase;font-size:22px;transform:rotate(-1.2deg);margin:10px 0 30px}.track{display:inline-block;animation:mq 22s linear infinite}@keyframes mq{to{transform:translateX(-50%)}}
+.cl{position:relative;border-radius:24px;padding:26px 24px 22px;color:var(--ink);min-height:300px;display:flex;flex-direction:column;overflow:hidden;transition:transform .25s,box-shadow .25s}.cl:hover{transform:translateY(-8px) rotate(-1deg);box-shadow:0 18px 40px #0008}
+.cl .em{position:absolute;right:-6px;top:-10px;font-size:110px;opacity:.35;transform:rotate(12deg)}.cl h3{font-size:34px;margin:0 0 10px;text-transform:uppercase;line-height:1;color:var(--ink)}.cl .lv{display:inline-block;background:var(--ink);color:var(--tx);border-radius:99px;padding:3px 12px;font-size:13px;font-weight:700;align-self:flex-start}.cl p{margin:10px 0 0;font-size:16px;color:var(--ink)}.cl .pick{margin-top:auto;padding-top:16px;color:var(--ink);font-weight:800;text-decoration:none}.cl .pick:hover{text-decoration:underline}
+nav a.btn{color:var(--ink)}@media (prefers-reduced-motion:reduce){.kt span,.track,.kt .hl{animation:none;opacity:1;transform:none}}
+</style></head><body>
+<nav><b>ESTACIÓN 11</b><a href="#clases">Clases</a><a href="#como">Cómo funciona</a><a href="#nosotros">Quiénes somos</a><a href="#testimonios">Testimonios</a><a href="#contacto">Contacto</a><a class="btn" style="padding:8px 18px;font-size:14px" href="#prueba">Clase de prueba</a></nav>
+<header class="hero"><div class="in"><p class="tag">Academia de baile para todas las edades · Carabayllo</p><h1 class="kt"><span style="--i:0">Sé</span> <span style="--i:1">de</span> <span style="--i:2">los</span> <span style="--i:3">primeros</span> <span style="--i:4">en</span> <span class="hl" style="--i:5">abordar</span></h1><p class="rot">Baila <b id="rw">Urbano</b></p><p><a class="btn" href="#prueba">Reservar clase de prueba</a> &nbsp; <a class="btn" style="background:#25d366;color:#fff" href="https://wa.me/51000000000?text=Hola%2C%20quiero%20info%20de%20las%20clases" target="_blank" rel="noopener">WhatsApp</a></p></div></header><div class="marq"><div class="track" id="tk"></div></div>
+<section id="clases"><h2>Clases por estilo</h2><div class="grid" id="cl"></div></section>
+<section id="como"><h2>Cómo funciona</h2><div class="grid"><div class="card"><h3>1. Elige tu estilo</h3><p>Mira las clases y su nivel.</p></div><div class="card"><h3>2. Pide tu clase de prueba</h3><p>Llena el formulario en 1 minuto.</p></div><div class="card"><h3>3. Te escribimos</h3><p>Confirmamos tu horario por WhatsApp.</p></div></div></section>
+<section id="nosotros"><h2>Quiénes somos</h2><p style="color:var(--mu);max-width:620px">Estación 11 Dance Academy: una escuela de baile para todas las edades, con clases de urbano, caporales, bachata y más. [Texto de ejemplo, editable]</p></section>
+<section id="testimonios"><h2>Testimonios</h2><div class="grid"><div class="card"><p>“[Testimonio de ejemplo de un alumno]”</p><p><b>— Nombre, Estilo</b></p></div><div class="card"><p>“[Testimonio de ejemplo de un padre de familia]”</p><p><b>— Nombre, Urban Kids</b></p></div></div></section>
+<section id="prueba"><h2>Clase de prueba</h2>
+<form id="f"><input name="n" placeholder="Nombre" required><input name="t" placeholder="WhatsApp / teléfono" required><select name="e" id="se"></select><select name="v"><option>Principiante</option><option>Intermedio</option><option>Avanzado</option></select><input name="h" placeholder="Horario preferido (ej. sábados en la tarde)"><textarea name="m" rows="3" placeholder="Mensaje (opcional)"></textarea><button class="btn" type="submit">Enviar solicitud</button></form>
+<div id="ok"><b>¡Listo! Recibimos tu solicitud.</b><p style="color:var(--mu)">También puedes enviarla directo por WhatsApp:</p><a class="btn" id="wa" style="background:#25d366;color:#fff" target="_blank" rel="noopener">Enviar por WhatsApp</a></div></section>
+<section id="contacto"><h2>Contacto</h2><p style="color:var(--mu)">Isabel Chimpu Occllo 949, Carabayllo, Lima · Instagram @e11.danceacademy</p><a class="btn" style="background:#25d366;color:#fff" href="https://wa.me/51000000000?text=Hola%2C%20quiero%20info%20de%20las%20clases" target="_blank" rel="noopener">Escríbenos por WhatsApp</a></section>
+<footer>Demo con contenido de ejemplo · Hecho por [Nombre de la agencia]</footer>
+<a class="fab" href="https://wa.me/51000000000?text=Hola%2C%20quiero%20info%20de%20las%20clases" target="_blank" rel="noopener">WhatsApp</a>
+<script>
+var C=[["Urbano","Intermedio","Jóvenes y adultos","Técnica y coreografía"],["Urban Kids","Principiante","Niños","Diversión y coordinación"],["Caporales","Todos","Todas las edades","Fuerza y tradición"],["Sexy Reggaeton","Intermedio","Adultos","Actitud y soltura"],["Bachata","Principiante","Todas las edades","Pareja y ritmo"],["Taller de Salsa","Todos","Todas las edades","Todos los sábados"]];
+var g=document.getElementById('cl'),s=document.getElementById('se');
+var G=['#ffd62e,#ff8a00','#ff4d8d,#ffa3cf','#35e0ff,#7affc1','#ff5a36,#ffb199','#c77dff,#ff9bd0','#b6ff3b,#ffd62e'],E=['🔥','🧸','💃','❤️‍🔥','🌹','🎶'];
+C.forEach(function(c,i){g.innerHTML+='<div class="cl" style="background:linear-gradient(135deg,'+G[i]+')"><span class="em">'+E[i]+'</span><span class="lv">'+c[1]+'</span><h3 style="margin-top:14px">'+c[0]+'</h3><p><b>Para:</b> '+c[2]+'</p><p><b>Enfoque:</b> '+c[3]+'</p><a class="pick" href="#prueba" data-s="'+c[0]+'">Quiero esta clase →</a></div>';s.innerHTML+='<option>'+c[0]+'</option>'});
+g.addEventListener('click',function(e){var a=e.target.closest('.pick');if(a)s.value=a.dataset.s});
+var names=C.map(function(c){return c[0]}),k=0,rw=document.getElementById('rw');setInterval(function(){k=(k+1)%names.length;rw.style.animation='none';rw.offsetWidth;rw.style.animation='';rw.textContent=names[k]},1800);
+var t=names.join(' ✦ ')+' ✦ ';document.getElementById('tk').textContent=t+t+t+t;
+document.getElementById('f').addEventListener('submit',function(e){e.preventDefault();var d=new FormData(e.target);
+var t='Hola, quiero una clase de prueba.\nNombre: '+d.get('n')+'\nTeléfono: '+d.get('t')+'\nEstilo: '+d.get('e')+'\nNivel: '+d.get('v')+'\nHorario: '+d.get('h')+'\nMensaje: '+d.get('m');
+document.getElementById('wa').href='https://wa.me/51000000000?text='+encodeURIComponent(t);e.target.style.display='none';document.getElementById('ok').style.display='block'});
+</script></body></html>
